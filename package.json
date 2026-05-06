@@ -1,0 +1,25 @@
+{
+  "name": "projet-test",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/dridiolfa-gif/test-project#readme",
+  "bugs": {
+    "url": "https://github.com/dridiolfa-gif/test-project/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dridiolfa-gif/test-project.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "dev": "nodemon index.js"
+  },
+  "dependencies": {
+    "express": "^5.2.1",
+    "mongoose": "^9.6.0",
+    "nodemon": "^3.1.14"
+  }
+}
